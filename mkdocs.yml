@@ -6,7 +6,9 @@ nav:
   - Home: index.md
   - How to Get Started:
     - Quickstart - MC2DP Overview: index.md
-    - Login Page: loginoverview.md
+    - Login Page:
+      - login/index.md
+      - First Time Login: login/first_time_login.md
     - Demonstration Video: demo_video.md
     - Exploration Page: exploration_page.md
     - Mesh Metadata Page: mesh_metadata_page.md
@@ -22,10 +24,12 @@ nav:
   - Contact: contact.md
 
 theme:
+  name: material
+  features:
+    - navigation.indexes
   favicon: img/favicon.ico
   logo: img/mc2dp-logo.png
-  name: material
-
+  
   palette:
 
    # Palette toggle for light mode
