@@ -27,7 +27,4 @@ MC2DP uses CILogon to log in with your ORCID iD. To log in, MC2DP needs to recei
 
 ## Need Help?
 
-If you are still unable to log in for the first time with your ORCID iD, please contact our help desk at [support@gen3.org](mailto:support@gen3.org).
-
-
-For first time users may need to update the visibility of their ORCID email to login. Please follow the steps below to update your email visibility and login to MC2DP.
+If you are still unable to log in for the first time with your ORCID iD, please contact our help desk at [mc2dp@occ-data.org](mailto:mc2dp@occ-data.org).
